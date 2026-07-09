@@ -1,0 +1,351 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+body {
+  background-color: #0b0d12; 
+  color: #f0ebe1;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #151a23;
+  border-bottom: 3px solid #c79c6e;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
+
+
+.logo h2 {
+  color: #ff8000;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.navigation ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.navigation a {
+  color: #aad372;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 17px;
+  text-transform: uppercase;
+  transition: all 0.2s ease-in-out;
+}
+
+.navigation a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #ff8000;
+  transform: scale(1.05);
+}
+
+.user-profile span {
+  color: #c79c6e;
+  font-style: italic;
+  font-size: 15px;
+  border: 1px solid #c79c6e;
+  padding: 5px 12px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 4px;
+}
+
+.lfg-container, .form-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.page-title {
+  color: #ff8000;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.9);
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+/* Общие контейнеры страниц */
+.lfg-container, .form-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.page-title {
+  color: #ff8000;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.9);
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+/* Стили фильтров */
+.filter-bar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  background: #151a23;
+  padding: 15px;
+  border: 1px solid #c79c6e;
+  border-radius: 4px;
+}
+
+/* Общие стили для кнопок и инпутов */
+.wow-input {
+  flex: 1;
+  background: #0f1115;
+  border: 1px solid #4a3c31;
+  color: #f0ebe1;
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 3px;
+}
+.wow-input:focus {
+  border-color: #ff8000;
+  outline: none;
+}
+
+.wow-btn {
+  background: #2a1e17;
+  border: 1px solid #c79c6e;
+  color: #c79c6e;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: all 0.2s;
+}
+.wow-btn:hover, .wow-btn.active {
+  background: #ff8000;
+  color: #fff;
+  border-color: #fff;
+}
+
+/* Карточки сборов */
+.groups-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.group-card {
+  background: #1c212e;
+  border: 1px solid #4a3c31;
+  border-left: 5px solid #c79c6e;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.card-header h3 {
+  color: #fff;
+}
+.badge {
+  background: #ff8000;
+  color: #fff;
+  padding: 3px 8px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 3px;
+}
+.leader {
+  color: #aad372;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.desc {
+  color: #cccccc;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+.voice-info {
+  background: rgba(0,0,0,0.3);
+  padding: 8px;
+  border: 1px dashed #4a3c31;
+  color: #00ff88;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.slots {
+  color: #aaa;
+  font-style: italic;
+}
+.wow-btn-action, .wow-btn-submit {
+  background: linear-gradient(to bottom, #bd6d24, #733c0d);
+  border: 1px solid #c79c6e;
+  color: #fff;
+  padding: 10px 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-shadow: 1px 1px 2px #000;
+}
+.wow-btn-action:hover, .wow-btn-submit:hover {
+  filter: brightness(1.2);
+}
+
+/* Формы */
+.wow-form {
+  background: #151a23;
+  padding: 30px;
+  border: 1px solid #c79c6e;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.form-group label {
+  color: #c79c6e;
+  font-weight: bold;
+}
+.form-subtitle {
+  color: #aaa;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+/* Стили для валидации */
+.wow-input-error {
+  border-color: #ff4444 !important;
+  box-shadow: 0 0 8px rgba(255, 68, 68, 0.4);
+}
+
+.wow-error-text {
+  color: #ff4444;
+  font-size: 13px;
+  font-weight: bold;
+  margin-top: 4px;
+  display: block;
+  text-shadow: 1px 1px 2px #000;
+}
+
+/* Стили для модального окна */
+.wow-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.wow-modal-box {
+  background: #1c1713;
+  border: 3px solid #c79c6e;
+  padding: 30px;
+  max-width: 450px;
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9);
+  text-align: center;
+}
+
+.wow-modal-title {
+  color: #ff8000;
+  font-size: 20px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.wow-modal-text {
+  color: #f0ebe1;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.wow-modal-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Контейнер формы внутри карточки */
+.wow-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Названия полей */
+.form-group label {
+  display: block;
+  color: #c79c6e; /* Классический золотисто-бежевый цвет WoW */
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Кастомные выпадающие списки (селекты) */
+select.wow-input {
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='%23c79c6e'><path d='M0 0l5 6 5-6z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 35px;
+  cursor: pointer;
+}
+
+select.wow-input option {
+  background-color: #1a120b;
+  color: #f5e3c3;
+}
+
+/* Кнопка в шапке (маленькая, аккуратная, как ты просил) */
+.nav-profile-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 14px;
+  background: linear-gradient(180deg, #2d1f14 0%, #1a120b 100%);
+  border: 1px solid #4a3c31;
+  border-radius: 4px;
+  color: #f5e3c3;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  box-shadow: inset 0 1px 3px rgba(255,255,255,0.05);
+}
+
+.nav-profile-btn:hover {
+  border-color: #c79c6e;
+  color: #fff;
+  box-shadow: 0 0 8px rgba(199, 156, 110, 0.3);
+}
+
+/* Стили для списка активных заявок игрока */
+.profile-app-card {
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.profile-app-card:hover {
+  transform: translateX(4px);
+  border-color: #00ff88;
+} 
