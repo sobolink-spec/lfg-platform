@@ -1,16 +1,30 @@
-# React + Vite
+# LFG Platform — Поиск группы для WoW
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Веб-приложение для организации рейдов и поиска игроков в World of Warcraft. Платформа позволяет рейдерам создавать группы с описанием задач, а игрокам — находить подходящие рейды и записываться в них.
 
-Currently, two official plugins are available:
+## 🛠 Стек технологий
+* **Frontend:** React, [укажите библиотеки, если использовали: например, Tailwind CSS / Styled Components / Axios]
+* **Backend/API:** Node.js, [укажите если есть: Express / MongoDB / Firebase]
+* **State Management:** [например: React Context / Redux]
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Как запустить проект
 
-## React Compiler
+1. **Клонируйте репозиторий:**
+   `git clone https://github.com/sobolink-spec/lfg-platform.git`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2. **Установите зависимости:**
+   Перейдите в папку с проектом и выполните:
+   `npm install`
 
-## Expanding the ESLint configuration
+3. **Запустите проект:**
+   `npm run dev`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+После этого приложение будет доступно по адресу `http://localhost:5173` (или другому порту, указанному в терминале).
+
+## 📋 Функционал
+* **Создание рейдов:** Пользователи могут указывать сложность, требования к персонажу и описание рейда.
+* **Поиск:** Фильтрация активных рейдов.
+* **Система заявок:** Возможность записаться в выбранный рейд в один клик.
+
+## 📌 Статус проекта
+Проект находится в стадии разработки. Планируется добавление авторизации пользователей и интеграция с игровым API для проверки прогресса персонажей.
